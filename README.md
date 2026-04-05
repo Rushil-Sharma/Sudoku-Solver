@@ -7,7 +7,8 @@ You need to paste a png file in the same folder as your image_to_text.py and mai
 you can just use the test.png 
 
 Then you need to paste this exact command into your terminal in your current directory
-<pre> ```python image_to_text.py ; gcc main.c ; ./a.exe``` </pre>
+
+```python image_to_text.py ; gcc main.c ; ./a.exe```
 
 After it runs, you should enter a valid .png image as a file name (or else it will give an error)
 
